@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Dr. Zamimah Masnun Aurpa | Portfolio</title>
+    <meta name="description" content="Portfolio of Dr. Zamimah Masnun Aurpa — MBBS Graduate & Intern Doctor at Shaheed Suhrawardy Medical College. Passionate about healthcare, compassion, and making a difference.">
+    <meta name="keywords" content="Zamimah Masnun Aurpa, Doctor, MBBS, Shaheed Suhrawardy Medical College, Intern Doctor, Portfolio">
+    <meta name="author" content="Zamimah Masnun Aurpa">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Dr. Zamimah Masnun Aurpa | Portfolio">
+    <meta property="og:description" content="MBBS Graduate & Intern Doctor — Shaheed Suhrawardy Medical College">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon as medical emoji -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🩺</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="customCursor">
+        <svg viewBox="0 0 64 64" width="40" height="40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Stethoscope SVG -->
+            <path d="M20 10 C20 10, 16 10, 16 16 L16 32 C16 40, 24 46, 32 46 C40 46, 48 40, 48 32 L48 16 C48 10, 44 10, 44 10" stroke="#e8a4b8" stroke-width="3" stroke-linecap="round" fill="none"/>
+            <circle cx="32" cy="50" r="6" fill="#e8a4b8" stroke="#d4819a" stroke-width="2"/>
+            <circle cx="32" cy="50" r="2.5" fill="#fff"/>
+            <circle cx="20" cy="8" r="3" fill="#e8a4b8"/>
+            <circle cx="44" cy="8" r="3" fill="#e8a4b8"/>
+        </svg>
+    </div>
+    <div class="cursor-trail" id="cursorTrail"></div>
+
+    <!-- Floating Hearts Background -->
+    <div class="floating-elements" id="floatingElements"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-icon">🩺</span>
+                <span class="logo-text">Dr. Aurpa</span>
+            </a>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active" data-section="home">🏠 Home</a>
+                <a href="#about" class="nav-link" data-section="about">💝 About</a>
+                <a href="#education" class="nav-link" data-section="education">🎓 Education</a>
+                <a href="#journey" class="nav-link" data-section="journey">✨ Journey</a>
+                <a href="#skills" class="nav-link" data-section="skills">💊 Skills</a>
+                <a href="#gallery" class="nav-link" data-section="gallery">🌸 Gallery</a>
+                <a href="#contact" class="nav-link" data-section="contact">📞 Contact</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-animation">
+            <div class="pulse-circle"></div>
+            <div class="pulse-circle delay-1"></div>
+            <div class="pulse-circle delay-2"></div>
+        </div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <div class="hero-image-wrapper">
+                <div class="image-ring">
+                    <div class="ring-pulse"></div>
+                </div>
+                <div class="profile-image-container">
+                    <img src="Ap.jpg" alt="Dr. Zamimah Masnun Aurpa" class="profile-image" id="profileImage">
+                    <div class="image-overlay"></div>
+                </div>
+                <div class="floating-badge badge-1">🩺</div>
+                <div class="floating-badge badge-2">💊</div>
+                <div class="floating-badge badge-3">🌸</div>
+                <div class="floating-badge badge-4">✨</div>
+            </div>
+            <div class="hero-text">
+                <p class="hero-bismillah">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+                <p class="hero-greeting" id="heroGreeting">Assalamu Alaikum, I'm</p>
+                <h1 class="hero-name">
+                    <span class="name-line">Zamimah Masnun</span>
+                    <span class="name-line accent">Aurpa</span>
+                </h1>
+                <div class="hero-title-wrapper">
+                    <span class="hero-title-icon">🩺</span>
+                    <p class="hero-title" id="heroTitle"></p>
+                    <span class="typing-cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    Healing with faith & compassion 💕 Serving humanity as an act of worship 🌿
+                </p>
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-primary">
+                        <span>Know More About Me</span>
+                        <span class="btn-icon">💝</span>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Get In Touch</span>
+                        <span class="btn-icon">📨</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll Down ✨</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+        <div class="section-header">
+            <span class="section-emoji">💝</span>
+            <h2 class="section-title">About Me</h2>
+            <p class="section-subtitle">Get to know the person behind the stethoscope 🩺</p>
+            <div class="title-decoration">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="about-container">
+            <div class="about-card glass-card">
+                <div class="about-icon">👩‍⚕️</div>
+                <h3>Who Am I?</h3>
+                <p>I am <strong>Zamimah Masnun Aurpa</strong>, a passionate and dedicated medical professional. Currently serving as an <em>Intern Doctor</em> at Shaheed Suhrawardy Medical College & Hospital, I believe in the power of compassion, empathy, and knowledge in healing. Alhamdulillah for this journey 🌸</p>
+            </div>
+            <div class="about-card glass-card">
+                <div class="about-icon">💖</div>
+                <h3>My Philosophy</h3>
+                <p>Medicine is not just a profession for me — it's an Amanah (trust) from Allah ﷻ. Every patient deserves the best care, and I strive to bring warmth, understanding, and excellence to every interaction. Healing goes beyond prescriptions; it starts with Tawakkul and a genuine smile. 😊</p>
+            </div>
+            <div class="about-card glass-card">
+                <div class="about-icon">🌟</div>
+                <h3>My Vision</h3>
+                <p>I aspire to contribute to healthcare that is accessible, compassionate, and innovative. My journey in medicine is driven by the desire to serve humanity for the sake of Allah, making a meaningful difference in people's lives. In Shaa Allah 🌿</p>
+            </div>
+        </div>
+        <div class="about-stats">
+            <div class="stat-item">
+                <div class="stat-number" data-target="5">0</div>
+                <div class="stat-label">Years of Medical Education 📚</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-target="1">0</div>
+                <div class="stat-label">Year Internship 🏥</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-icon-stat">∞</div>
+                <div class="stat-label">Passion for Healing 💕</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-icon-stat">💯</div>
+                <div class="stat-label">Dedication & Commitment</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education-section" id="education">
+        <div class="section-header">
+            <span class="section-emoji">🎓</span>
+            <h2 class="section-title">Education</h2>
+            <p class="section-subtitle">My academic journey through the years 📖</p>
+            <div class="title-decoration">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-marker">
+                    <span>🏥</span>
+                </div>
+                <div class="timeline-content glass-card">
+                    <div class="timeline-badge">Current</div>
+                    <h3>Internship 👩‍⚕️</h3>
+                    <h4>Shaheed Suhrawardy Medical College & Hospital</h4>
+                    <p class="timeline-date">2025 — Present</p>
+                    <p>Currently completing internship training, gaining hands-on clinical experience across various departments. Learning, growing, and serving patients every single day. 🌟</p>
+                    <div class="timeline-tags">
+                        <span class="tag">Clinical Rotations</span>
+                        <span class="tag">Patient Care</span>
+                        <span class="tag">Medical Training</span>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" data-aos="fade-left">
+                <div class="timeline-marker">
+                    <span>🎓</span>
+                </div>
+                <div class="timeline-content glass-card">
+                    <h3>MBBS 📋</h3>
+                    <h4>Shaheed Suhrawardy Medical College</h4>
+                    <p class="timeline-date">2020 — 2025</p>
+                    <p>Completed Bachelor of Medicine, Bachelor of Surgery (MBBS) degree. Five years of rigorous academic and clinical training that shaped me into the doctor I am today. 💪</p>
+                    <div class="timeline-tags">
+                        <span class="tag">Anatomy</span>
+                        <span class="tag">Physiology</span>
+                        <span class="tag">Pharmacology</span>
+                        <span class="tag">Medicine</span>
+                        <span class="tag">Surgery</span>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-marker">
+                    <span>📚</span>
+                </div>
+                <div class="timeline-content glass-card">
+                    <h3>Higher Secondary Certificate (HSC) 🔬</h3>
+                    <h4>Chittagong College</h4>
+                    <p class="timeline-date">2017 — 2019</p>
+                    <p>Completed Higher Secondary Certificate in Science stream. This is where the foundation was laid, and the dream of becoming a doctor began to take shape. 🌱</p>
+                    <div class="timeline-tags">
+                        <span class="tag">Science</span>
+                        <span class="tag">Biology</span>
+                        <span class="tag">Chemistry</span>
+                        <span class="tag">Physics</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Journey Section -->
+    <section class="section journey-section" id="journey">
+        <div class="section-header">
+            <span class="section-emoji">✨</span>
+            <h2 class="section-title">My Journey</h2>
+            <p class="section-subtitle">The path that led me to where I am today 🛤️</p>
+            <div class="title-decoration">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="journey-grid">
+            <div class="journey-card glass-card" data-tilt>
+                <div class="journey-card-icon">🌱</div>
+                <h3>The Beginning</h3>
+                <p>Every great journey starts with a single step. My love for science and desire to help others sparked the dream of becoming a doctor during my school days in Chittagong.</p>
+                <div class="journey-card-decoration">🌸</div>
+            </div>
+            <div class="journey-card glass-card" data-tilt>
+                <div class="journey-card-icon">📖</div>
+                <h3>The Preparation</h3>
+                <p>Chittagong College gave me the academic foundation I needed. Late nights studying, the joy of understanding complex concepts, and the determination to pursue medicine.</p>
+                <div class="journey-card-decoration">✨</div>
+            </div>
+            <div class="journey-card glass-card" data-tilt>
+                <div class="journey-card-icon">🏥</div>
+                <h3>Medical School</h3>
+                <p>Shaheed Suhrawardy Medical College became my second home. Five years of transformative learning — from the anatomy lab to the hospital wards, each day brought new knowledge.</p>
+                <div class="journey-card-decoration">💊</div>
+            </div>
+            <div class="journey-card glass-card" data-tilt>
+                <div class="journey-card-icon">🩺</div>
+                <h3>The Doctor</h3>
+                <p>Now as an intern doctor, I'm living my dream. Each patient interaction, each diagnosis, each treatment plan — they all remind me why I chose this beautiful profession.</p>
+                <div class="journey-card-decoration">💝</div>
+            </div>
+            <div class="journey-card glass-card" data-tilt>
+                <div class="journey-card-icon">🎯</div>
+                <h3>The Future</h3>
+                <p>The journey doesn't stop here. I'm committed to lifelong learning, specialization, and continuing to serve patients with the same passion and dedication.</p>
+                <div class="journey-card-decoration">🌟</div>
+            </div>
+            <div class="journey-card glass-card" data-tilt>
+                <div class="journey-card-icon">💖</div>
+                <h3>The Heart</h3>
+                <p>Behind every prescription is a caring heart. I believe medicine is an art of love — and I practice it with every fiber of my being. Compassion is my greatest tool.</p>
+                <div class="journey-card-decoration">🌺</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills-section" id="skills">
+        <div class="section-header">
+            <span class="section-emoji">💊</span>
+            <h2 class="section-title">Skills & Expertise</h2>
+            <p class="section-subtitle">Professional competencies and areas of knowledge 🧠</p>
+            <div class="title-decoration">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="skills-container">
+            <div class="skills-column">
+                <h3 class="skills-category-title">🩺 Clinical Skills</h3>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Patient Assessment & History Taking</span>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Clinical Examination</span>
+                        <span class="skill-percent">88%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="88"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Diagnostic Reasoning</span>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Emergency Medicine</span>
+                        <span class="skill-percent">82%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="82"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Pharmacology & Prescription</span>
+                        <span class="skill-percent">87%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="87"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skills-column">
+                <h3 class="skills-category-title">💝 Soft Skills</h3>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Patient Communication</span>
+                        <span class="skill-percent">95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Empathy & Compassion</span>
+                        <span class="skill-percent">98%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="98"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Teamwork & Collaboration</span>
+                        <span class="skill-percent">92%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="92"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Time Management</span>
+                        <span class="skill-percent">88%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="88"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span>Leadership & Decision Making</span>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="expertise-tags">
+            <span class="expertise-tag">🫀 Cardiology</span>
+            <span class="expertise-tag">🧠 Neurology</span>
+            <span class="expertise-tag">🦴 Orthopedics</span>
+            <span class="expertise-tag">👶 Pediatrics</span>
+            <span class="expertise-tag">🤰 Gynecology</span>
+            <span class="expertise-tag">🔬 Pathology</span>
+            <span class="expertise-tag">💉 Surgery</span>
+            <span class="expertise-tag">🩻 Radiology</span>
+            <span class="expertise-tag">👁️ Ophthalmology</span>
+            <span class="expertise-tag">🦷 ENT</span>
+            <span class="expertise-tag">🧬 Biochemistry</span>
+            <span class="expertise-tag">💊 Pharmacology</span>
+        </div>
+    </section>
+
+    <!-- Gallery / Highlights Section -->
+    <section class="section gallery-section" id="gallery">
+        <div class="section-header">
+            <span class="section-emoji">🌸</span>
+            <h2 class="section-title">Highlights</h2>
+            <p class="section-subtitle">Moments and milestones that matter most 📸</p>
+            <div class="title-decoration">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="highlights-grid">
+            <div class="highlight-card glass-card">
+                <div class="highlight-emoji">🎓</div>
+                <h3>MBBS Graduate</h3>
+                <p>Successfully completed MBBS from one of the most prestigious medical colleges in Bangladesh</p>
+                <div class="highlight-shimmer"></div>
+            </div>
+            <div class="highlight-card glass-card">
+                <div class="highlight-emoji">🏥</div>
+                <h3>Intern Doctor</h3>
+                <p>Currently serving as an Intern Doctor, gaining real-world clinical experience</p>
+                <div class="highlight-shimmer"></div>
+            </div>
+            <div class="highlight-card glass-card">
+                <div class="highlight-emoji">💉</div>
+                <h3>Clinical Training</h3>
+                <p>Extensive hands-on training across multiple medical departments and specialties</p>
+                <div class="highlight-shimmer"></div>
+            </div>
+            <div class="highlight-card glass-card">
+                <div class="highlight-emoji">🌟</div>
+                <h3>Dedicated Learner</h3>
+                <p>Continuously expanding knowledge and skills through workshops and medical conferences</p>
+                <div class="highlight-shimmer"></div>
+            </div>
+            <div class="highlight-card glass-card">
+                <div class="highlight-emoji">💖</div>
+                <h3>Compassionate Care</h3>
+                <p>Known for providing patient-centered care with empathy and understanding</p>
+                <div class="highlight-shimmer"></div>
+            </div>
+            <div class="highlight-card glass-card">
+                <div class="highlight-emoji">🌍</div>
+                <h3>Future Leader</h3>
+                <p>Aspiring to contribute to healthcare innovation and community health initiatives</p>
+                <div class="highlight-shimmer"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="quote-section">
+        <div class="quote-container">
+            <div class="quote-marks">"</div>
+            <blockquote class="quote-text">
+                Whoever relieves a believer's distress of the distressful aspects of this world, Allah will rescue him from a difficulty of the difficulties of the Hereafter.
+            </blockquote>
+            <cite class="quote-author">— Prophet Muhammad ﷺ (Sahih Muslim) 💝</cite>
+        </div>
+        <div class="quote-container" style="margin-top: 40px;">
+            <div class="quote-marks">"</div>
+            <blockquote class="quote-text">
+                The good physician treats the disease; the great physician treats the patient who has the disease.
+            </blockquote>
+            <cite class="quote-author">— Sir William Osler 🌿</cite>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="section-header">
+            <span class="section-emoji">📞</span>
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">I'd love to hear from you 💌</p>
+            <div class="title-decoration">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-card glass-card">
+                    <div class="contact-icon">📱</div>
+                    <h3>Phone</h3>
+                    <a href="tel:+8801301670727" class="contact-link">+880 1301-670727</a>
+                </div>
+                <div class="contact-card glass-card">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email</h3>
+                    <a href="mailto:zamimahmasnun4@gmail.com" class="contact-link">zamimahmasnun4@gmail.com</a>
+                </div>
+                <div class="contact-card glass-card">
+                    <div class="contact-icon">🏥</div>
+                    <h3>Location</h3>
+                    <p class="contact-link">Shaheed Suhrawardy Medical College<br>Dhaka, Bangladesh 🇧🇩</p>
+                </div>
+            </div>
+            <div class="contact-message glass-card">
+                <div class="message-header">
+                    <span class="message-emoji">💌</span>
+                    <h3>Drop a Message</h3>
+                </div>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name 🌸</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name..." required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email 📧</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email..." required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message 💬</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write something nice..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span>Send Message</span>
+                        <span class="btn-icon">💕</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Identity & Inspiration -->
+    <section class="section inspiration-section">
+        <div class="inspiration-container">
+            <div class="inspiration-card glass-card">
+                <div class="inspiration-arabic">وَمَنْ أَحْيَاهَا فَكَأَنَّمَا أَحْيَا النَّاسَ جَمِيعًا</div>
+                <div class="inspiration-translation">
+                    "And whoever saves a life, it is as if he had saved all of mankind."
+                </div>
+                <div class="inspiration-source">— Surah Al-Ma'idah (5:32) 🌿</div>
+            </div>
+            <div class="inspiration-card glass-card">
+                <div class="inspiration-arabic">وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ</div>
+                <div class="inspiration-translation">
+                    "And when I am ill, it is He who cures me."
+                </div>
+                <div class="inspiration-source">— Surah Ash-Shu'ara (26:80) 💝</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-heartbeat">
+                <svg class="heartbeat-line" viewBox="0 0 600 100" preserveAspectRatio="none">
+                    <polyline class="heartbeat-path" points="0,50 100,50 120,50 140,20 160,80 180,50 200,50 300,50 320,50 340,20 360,80 380,50 400,50 500,50 520,50 540,20 560,80 580,50 600,50" fill="none" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </div>
+            <div class="footer-info">
+                <p class="footer-name">Dr. Zamimah Masnun Aurpa 🩺</p>
+                <p class="footer-tagline">Healing with Faith, Heart & Compassion 💝</p>
+                <div class="footer-divider"></div>
+                <p class="footer-copy">© 2025 Zamimah Masnun Aurpa. All Rights Reserved.</p>
+                <p class="footer-made">Made with 💖</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <span>↑</span>
+        <span class="btt-text">Top</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
